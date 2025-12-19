@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tera-Studios - Presupuesto</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" id="logo"><h1>Tera-Studios</h1></a>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="galeria.html">Galería</a>
+            <a href="presupuesto.html" class="active">Presupuesto</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 id="titpres">Solicita tu presupuesto</h2>
+        <form name="presupuesto" action="#" method="post">
+            <fieldset>
+                <legend>Datos de contacto</legend>
+                <label>Nombre: <input type="text" name="nombre" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{1,15}" required></label>
+                <label>Apellidos: <input type="text" name="apellidos" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{1,40}"
+                        required></label>
+                <label>Teléfono: <input type="text" name="telefono" pattern="\d{1,9}" required></label>
+                <label>Email: <input type="email" name="email" required></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Presupuesto</legend>
+                <label><input type="radio" name="producto" value="500" checked> Web básica (500 €)</label>
+                <label><input type="radio" name="producto" value="1000"> Web avanzada (1000 €)</label>
+                <label><input type="radio" name="producto" value="2000"> Tienda online (2000 €)</label>
+
+                <label>Plazo (meses): <input type="number" name="plazo" min="1" max="12" value="1"></label>
+
+                <label><input type="checkbox" name="extras" value="200"> SEO avanzado (+200 €)</label>
+                <label><input type="checkbox" name="extras" value="150"> Blog integrado (+150 €)</label>
+                <label><input type="checkbox" name="extras" value="300"> Multidioma (+300 €)</label>
+
+                <label>Total: <output name="total">500 €</output></label>
+            </fieldset>
+
+            <label><input type="checkbox" name="condiciones" required> Acepto las condiciones de privacidad</label>
+            <button type="submit">Enviar</button>
+            <button type="reset">Resetear</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Calle sin nombre, Madrid</p>
+        <div class="rrss">
+            <a href="https://www.instagram.com/">
+                <img src="../img/REDES_SS/instagram.jpg" alt="instagram" width="30" height="30" />
+            </a>
+            <a href="https://www.facebook.com/?locale=es_ES">
+                <img src="../img/REDES_SS/facebook.png" alt="facebook" width="30" height="30" />
+            </a>
+            <a href="https://x.com/?lang=es">
+                <img src="../img/REDES_SS/x.png" alt="x" width="30" height="30" /></a>
+            <a href="https://es.linkedin.com/">
+                <img src="../img/REDES_SS/linkedin.png" alt="linkedin" width="30" height="30" />
+            </a>
+        </div>
+        <p><small>Aviso legal</small></p>
+    </footer>
+
+
+    <script src="../js/presupuesto.js"></script>
+</body>
+
+</html>

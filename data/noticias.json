@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Nuevo diseño responsive",
+        "resumen": "Lanzamos un rediseño total de nuestros sitios web adaptados a móviles.",
+        "fecha": "Hoy"
+    },
+    {
+        "titulo": "Curso gratuito de JavaScript",
+        "resumen": "Inscríbete en nuestro taller online de JavaScript avanzado.",
+        "fecha": "Hoy"
+    },
+    {
+        "titulo": "Colaboración con Open Source",
+        "resumen": "Anunciamos nuestra colaboración con proyectos de código abierto.",
+        "fecha": "Hoy"
+    }
+]
